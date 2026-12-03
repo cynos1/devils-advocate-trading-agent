@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "session": 1,
+  "time": "16:43 UTC",
+  "mode": "live",
+  "dry": false,
+  "blocks": [],
+  "fills": [],
+  "equity": 101734.32,
+  "cash": 69985.32,
+  "free_cash": 69985.32,
+  "market_open": true,
+  "shares": {
+    "XLF": 400,
+    "XLP": 100
+  },
+  "open_options": [],
+  "eligible_count": 1,
+  "eligible": [
+    "XLF261207P00056500"
+  ],
+  "candidates": [
+    {
+      "symbol": "XLF261207P00056500",
+      "underlying": "XLF",
+      "kind": "put",
+      "strike": 56.5,
+      "expiry": "2026-12-07",
+      "days_to_expiry": 4,
+      "bid": 0.37,
+      "ask": 0.4,
+      "mid": 0.385,
+      "spread_pct": 0.0779,
+      "premium": 38.5,
+      "open_interest": 105,
+      "last_trade_age_days": 0.09,
+      "moneyness": -0.0008,
+      "implied_volatility": 0.1805
+    }
+  ],
+  "proposal": {
+    "action": "no_trade",
+    "underlying": "",
+    "contract_symbol": "",
+    "strike": 0.0,
+    "expiry": "",
+    "contracts": 0,
+    "expected_premium": 0.0,
+    "total_premium": 0.0,
+    "max_loss": 0.0,
+    "reasoning": "The proposer returned no readable JSON, so nothing was proposed.",
+    "raw": "",
+    "failed": true,
+    "corrections": []
+  }
+}

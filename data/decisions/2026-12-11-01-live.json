@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "session": 1,
+  "time": "07:13 UTC",
+  "mode": "live",
+  "dry": false,
+  "blocks": [
+    {
+      "rule": "market_closed",
+      "detail": "Market is closed. No action taken."
+    }
+  ],
+  "fills": [],
+  "equity": 100871.32,
+  "cash": 69985.32,
+  "free_cash": 69985.32,
+  "market_open": false,
+  "shares": {
+    "XLF": 400,
+    "XLP": 100
+  },
+  "open_options": [],
+  "eligible_count": 3,
+  "eligible": [
+    "XLE261218P00061000",
+    "XLF261216C00055500",
+    "XLF261218P00053000"
+  ],
+  "candidates": [
+    {
+      "symbol": "XLE261218P00061000",
+      "underlying": "XLE",
+      "kind": "put",
+      "strike": 61.0,
+      "expiry": "2026-12-18",
+      "days_to_expiry": 7,
+      "bid": 0.61,
+      "ask": 0.67,
+      "mid": 0.64,
+      "spread_pct": 0.0938,
+      "premium": 64.0,
+      "open_interest": 17711,
+      "last_trade_age_days": 0.45,
+      "moneyness": -0.0128,
+      "implied_volatility": 0.2672
+    },
+    {
+      "symbol": "XLF261216C00055500",
+      "underlying": "XLF",
+      "kind": "call",
+      "strike": 55.5,
+      "expiry": "2026-12-16",
+      "days_to_expiry": 5,
+      "bid": 0.3,
+      "ask": 0.33,
+      "mid": 0.315,
+      "spread_pct": 0.0952,
+      "premium": 31.5,
+      "open_interest": 199,
+      "last_trade_age_days": 0.47,
+      "moneyness": 0.0148,
+      "implied_volatility": 0.2474
+    },
+    {
+      "symbol": "XLF261218P00053000",
+      "underlying": "XLF",
+      "kind": "put",
+      "strike": 53.0,
+      "expiry": "2026-12-18",
+      "days_to_expiry": 7,
+      "bid": 0.28,
+      "ask": 0.29,
+      "mid": 0.285,
+      "spread_pct": 0.0351,
+      "premium": 28.5,
+      "open_interest": 92549,
+      "last_trade_age_days": 0.42,
+      "moneyness": -0.0309,
+      "implied_volatility": 0.2999
+    }
+  ]
+}

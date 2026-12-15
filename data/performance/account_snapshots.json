@@ -723,6 +723,16 @@
       "last_equity": 100844.32,
       "starting_equity": 100000.0,
       "source": "Alpaca paper account automated snapshot"
+    },
+    {
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T11:35:14.891756+00:00",
+      "equity": 100484.32,
+      "cash": 69985.32,
+      "portfolio_value": 100484.32,
+      "last_equity": 100354.32,
+      "starting_equity": 100000.0,
+      "source": "Alpaca paper account automated snapshot"
     }
   ]
 }

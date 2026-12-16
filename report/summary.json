@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:05:20+00:00",
+  "generated_at": "2026-12-16T22:16:23+00:00",
   "thresholds": {
     "proceed_below": 0.6,
     "block_above": 0.7
@@ -16,17 +16,17 @@
     "snapshot_count": 72,
     "latest": {
       "date": "2026-12-16",
-      "timestamp": "2026-12-16T07:05:19.984131+00:00",
-      "equity": 99961.32,
+      "timestamp": "2026-12-16T22:16:23.504246+00:00",
+      "equity": 100024.66,
       "cash": 69985.32,
-      "last_equity": 100354.32,
+      "last_equity": 99899.32,
       "starting_equity": 100000.0,
       "position_count": null,
       "source": "Alpaca paper account automated snapshot",
-      "pnl": -38.679999999993015,
-      "return_pct": -0.03867999999999301,
-      "snapshot_change": -523.0,
-      "broker_intraday_change": -393.0
+      "pnl": 24.660000000003492,
+      "return_pct": 0.02466000000000349,
+      "snapshot_change": -459.6600000000035,
+      "broker_intraday_change": 125.33999999999651
     },
     "snapshots": [
       {
@@ -1025,17 +1025,17 @@
       },
       {
         "date": "2026-12-16",
-        "timestamp": "2026-12-16T07:05:19.984131+00:00",
-        "equity": 99961.32,
+        "timestamp": "2026-12-16T22:16:23.504246+00:00",
+        "equity": 100024.66,
         "cash": 69985.32,
-        "last_equity": 100354.32,
+        "last_equity": 99899.32,
         "starting_equity": 100000.0,
         "position_count": null,
         "source": "Alpaca paper account automated snapshot",
-        "pnl": -38.679999999993015,
-        "return_pct": -0.03867999999999301,
-        "snapshot_change": -523.0,
-        "broker_intraday_change": -393.0
+        "pnl": 24.660000000003492,
+        "return_pct": 0.02466000000000349,
+        "snapshot_change": -459.6600000000035,
+        "broker_intraday_change": 125.33999999999651
       }
     ]
   },

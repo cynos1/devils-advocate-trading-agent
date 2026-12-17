@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-17",
+  "session": 1,
+  "time": "19:11 UTC",
+  "mode": "live",
+  "dry": false,
+  "blocks": [],
+  "fills": [],
+  "equity": 100403.32,
+  "cash": 69985.32,
+  "free_cash": 69985.32,
+  "market_open": true,
+  "shares": {
+    "XLF": 400,
+    "XLP": 100
+  },
+  "open_options": [],
+  "eligible_count": 1,
+  "eligible": [
+    "XLP261224P00087500"
+  ],
+  "candidates": [
+    {
+      "symbol": "XLP261224P00087500",
+      "underlying": "XLP",
+      "kind": "put",
+      "strike": 87.5,
+      "expiry": "2026-12-24",
+      "days_to_expiry": 7,
+      "bid": 1.08,
+      "ask": 1.12,
+      "mid": 1.1,
+      "spread_pct": 0.0364,
+      "premium": 110.0,
+      "open_interest": 2274,
+      "last_trade_age_days": 0.02,
+      "moneyness": -0.0035,
+      "implied_volatility": 0.2646
+    }
+  ],
+  "proposal": {
+    "action": "cash_secured_put",
+    "underlying": "XLP",
+    "contract_symbol": "XLP261224P00087500",
+    "strike": 87.5,
+    "expiry": "2026-12-24",
+    "contracts": 1,
+    "expected_premium": 110.0,
+    "total_premium": 110.0,
+    "max_loss": 8640.0,
+    "reasoning": "I'm comfortable owning more XLP at $87.50, slightly below the current price, and collecting $110 premium for a one-week obligation backed by ample free cash.",
+    "raw": "{\"action\": \"cash_secured_put\", \"underlying\": \"XLP\", \"contract_symbol\": \"XLP261224P00087500\", \"strike\": 87.5, \"expiry\": \"2026-12-24\", \"contracts\": 1, \"expected_premium\": 110.0, \"reasoning\": \"I'm comfortable owning more XLP at $87.50, slightly below the current price, and collecting $110 premium for a one-week obligation backed by ample free cash.\"}",
+    "failed": false,
+    "corrections": []
+  },
+  "objection": {
+    "severity": 0.6,
+    "failure_mode": "assignment_risk",
+    "objection": "Strike is only 0.4% below spot with just 7 days to expiry, making assignment highly likely on any minor pullback. The premium of $110 barely compensates for taking on another 100 shares of XLP concentration.",
+    "what_would_fix_it": "Move strike to 2-3% below spot or extend expiry for more premium cushion.",
+    "raw": "{\"severity\": 0.6, \"failure_mode\": \"assignment_risk\", \"objection\": \"Strike is only 0.4% below spot with just 7 days to expiry, making assignment highly likely on any minor pullback. The premium of $110 barely compensates for taking on another 100 shares of XLP concentration.\", \"what_would_fix_it\": \"Move strike to 2-3% below spot or extend expiry for more premium cushion.\"}",
+    "failed": false
+  },
+  "ruling1": {
+    "outcome": "revise",
+    "rationale": "The adversary raised assignment_risk at severity 0.60. Sending back for one revision. It also failed a hard limit: Max loss $8,640.00 exceeds the $5,020.17 limit (5% of equity).",
+    "substituted": false,
+    "original_contracts": 0,
+    "proposal": {
+      "action": "cash_secured_put",
+      "underlying": "XLP",
+      "contract_symbol": "XLP261224P00087500",
+      "strike": 87.5,
+      "expiry": "2026-12-24",
+      "contracts": 1,
+      "expected_premium": 110.0,
+      "total_premium": 110.0,
+      "max_loss": 8640.0,
+      "reasoning": "I'm comfortable owning more XLP at $87.50, slightly below the current price, and collecting $110 premium for a one-week obligation backed by ample free cash.",
+      "raw": "{\"action\": \"cash_secured_put\", \"underlying\": \"XLP\", \"contract_symbol\": \"XLP261224P00087500\", \"strike\": 87.5, \"expiry\": \"2026-12-24\", \"contracts\": 1, \"expected_premium\": 110.0, \"reasoning\": \"I'm comfortable owning more XLP at $87.50, slightly below the current price, and collecting $110 premium for a one-week obligation backed by ample free cash.\"}",
+      "failed": false,
+      "corrections": []
+    }
+  },
+  "revision": {
+    "action": "no_trade",
+    "underlying": "",
+    "contract_symbol": "",
+    "strike": 0.0,
+    "expiry": "",
+    "contracts": 0,
+    "expected_premium": 0.0,
+    "total_premium": 0.0,
+    "max_loss": 0.0,
+    "reasoning": "The only eligible contract is the same near-the-money put with 7 days to expiry that was already flagged for assignment risk, and no alternative strike or expiry is available on the list, so I'm passing rather than repeat the same flawed trade.",
+    "raw": "{\"action\": \"no_trade\", \"underlying\": \"\", \"contract_symbol\": \"\", \"strike\": 0, \"expiry\": \"\", \"contracts\": 0, \"expected_premium\": 0, \"reasoning\": \"The only eligible contract is the same near-the-money put with 7 days to expiry that was already flagged for assignment risk, and no alternative strike or expiry is available on the list, so I'm passing rather than repeat the same flawed trade.\"}",
+    "failed": false,
+    "corrections": []
+  },
+  "ruling": {
+    "outcome": "reject",
+    "rationale": "The revision produced no trade: The only eligible contract is the same near-the-money put with 7 days to expiry that was already flagged for assignment risk, and no alternative strike or expiry is available on the list, so I'm passing rather than repeat the same flawed trade.",
+    "substituted": false,
+    "original_contracts": 0,
+    "proposal": null
+  },
+  "final_ruling": {
+    "outcome": "reject",
+    "rationale": "The revision produced no trade: The only eligible contract is the same near-the-money put with 7 days to expiry that was already flagged for assignment risk, and no alternative strike or expiry is available on the list, so I'm passing rather than repeat the same flawed trade.",
+    "substituted": false,
+    "original_contracts": 0,
+    "proposal": null
+  }
+}

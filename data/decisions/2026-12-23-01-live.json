@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "session": 1,
+  "time": "20:03 UTC",
+  "mode": "live",
+  "dry": false,
+  "blocks": [
+    {
+      "rule": "no_candidates",
+      "detail": "No contract passed today's eligibility filters."
+    }
+  ],
+  "fills": [],
+  "equity": 100993.31,
+  "cash": 69985.32,
+  "free_cash": 69985.32,
+  "market_open": true,
+  "shares": {
+    "XLF": 400,
+    "XLP": 100
+  },
+  "open_options": [],
+  "eligible_count": 0,
+  "eligible": [],
+  "candidates": []
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:52:25+00:00",
+  "generated_at": "2026-12-31T20:59:04+00:00",
   "thresholds": {
     "proceed_below": 0.6,
     "block_above": 0.7
@@ -13,20 +13,20 @@
   },
   "performance": {
     "starting_equity": 100000.0,
-    "snapshot_count": 82,
+    "snapshot_count": 83,
     "latest": {
-      "date": "2026-12-30",
-      "timestamp": "2026-12-30T23:52:25.787705+00:00",
-      "equity": 100970.2,
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T20:59:04.159365+00:00",
+      "equity": 100738.82,
       "cash": 69985.32,
-      "last_equity": 101297.32,
+      "last_equity": 100967.32,
       "starting_equity": 100000.0,
       "position_count": null,
       "source": "Alpaca paper account automated snapshot",
-      "pnl": 970.1999999999971,
-      "return_pct": 0.9701999999999971,
-      "snapshot_change": -327.1200000000099,
-      "broker_intraday_change": -327.1200000000099
+      "pnl": 738.820000000007,
+      "return_pct": 0.738820000000007,
+      "snapshot_change": -231.3799999999901,
+      "broker_intraday_change": -228.5
     },
     "snapshots": [
       {
@@ -1176,16 +1176,30 @@
         "return_pct": 0.9701999999999971,
         "snapshot_change": -327.1200000000099,
         "broker_intraday_change": -327.1200000000099
+      },
+      {
+        "date": "2026-12-31",
+        "timestamp": "2026-12-31T20:59:04.159365+00:00",
+        "equity": 100738.82,
+        "cash": 69985.32,
+        "last_equity": 100967.32,
+        "starting_equity": 100000.0,
+        "position_count": null,
+        "source": "Alpaca paper account automated snapshot",
+        "pnl": 738.820000000007,
+        "return_pct": 0.738820000000007,
+        "snapshot_change": -231.3799999999901,
+        "broker_intraday_change": -228.5
       }
     ]
   },
   "decisions": {
     "all": {
-      "sessions": 95,
+      "sessions": 96,
       "revisions": 26,
       "substitutions": 6,
       "rejects": 34,
-      "no_trade": 86,
+      "no_trade": 87,
       "fills": 6,
       "oversized_initial": 14,
       "size_reduced": 6,
@@ -1195,11 +1209,11 @@
       "fresh_gate_block": 0
     },
     "live": {
-      "sessions": 88,
+      "sessions": 89,
       "revisions": 21,
       "substitutions": 3,
       "rejects": 31,
-      "no_trade": 82,
+      "no_trade": 83,
       "fills": 6,
       "oversized_initial": 10,
       "size_reduced": 3,
